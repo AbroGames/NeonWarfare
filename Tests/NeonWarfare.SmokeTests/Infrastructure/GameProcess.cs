@@ -83,7 +83,7 @@ public sealed partial class GameProcess : IDisposable
     public int ExitCode => _process.ExitCode;
 
     /// <summary>
-    /// GD.PrintRich turns BBCode into ANSI escapes even when stdout is redirected (checked on 4.7.1), so
+    /// GD.PrintRich turns BBCode into ANSI escapes even when stdout is redirected, so
     /// a Serilog line starts with "|\x1B[38;2;...m" rather than with its timestamp. Stripped once here,
     /// so neither the scanner nor a milestone has to know about it.
     /// </summary>
